@@ -186,16 +186,22 @@ font-family:'Poppins' ,sans-serif; ;}
     position: relative;
     
 }
+
+/* FIXED: the photo keeps its proportions inside the circle (no stretching/zoom).
+   object-fit: cover fills the circle without distorting the image;
+   object-position chooses which part of the photo stays visible. */
 .userImage{
     z-index: 99;
     position: relative;
     width: 340px;
     height: 340px;
+    max-width: none;
     border-radius: 50%;
     top: 5px;
     left: 5px;
-    
-    
+    display: block;
+    object-fit: cover;
+    object-position: center 30%;   /* 0% = top of photo, 100% = bottom */
 }
 /* Free chapter button: gentle pulse */
 .pulse-btn{
